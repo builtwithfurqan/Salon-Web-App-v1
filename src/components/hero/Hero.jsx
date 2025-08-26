@@ -10,7 +10,7 @@ export default function Hero() {
     return (
         <section
             id="hero"
-            className="relative min-h-screen flex items-center justify-center bg-gray-50 dark:bg-gray-900 transition-colors"
+            className="relative min-h-[90vh] flex items-center justify-center bg-gray-50 dark:bg-gray-900 transition-colors"
         >
             <div className="container mx-auto px-6 text-center">
                 {/* Animated Heading */}

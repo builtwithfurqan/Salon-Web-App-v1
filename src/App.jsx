@@ -7,6 +7,7 @@ import Services from './components/serices/Services'
 import Reviews from './components/reviews/Reviews'
 import About from './components/about/About'
 import TeamSection from './components/team/TeamSection'
+import Footer from './components/footer/Footer'
 
 const App = () => {
   return (
@@ -17,6 +18,7 @@ const App = () => {
       <Services />
       <Reviews />
       <TeamSection />
+      <Footer />
       <ContactForm />
       <FloatingButton />
     </>
